@@ -1,0 +1,13 @@
+EvoluFit Duo v1.2.0.6 — Tipografia atlética premium controlada
+
+Base: v1.2.0.4
+
+Arquivos alterados/adicionados:
+- CHANGELOG.md
+- README.md
+- package.json
+- RELEASE_NOTES_1_2_0_6.md
+- src/styles.css
+- src/routes/__root.tsx
+
+Observação: esta etapa altera apenas tipografia, variáveis CSS, carregamento de fontes e documentação. Não migra Supabase/back-end.

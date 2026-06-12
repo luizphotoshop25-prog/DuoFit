@@ -1,0 +1,29 @@
+PATCH v1.2.3 — Gerar treino editável a partir do Plano Inteligente
+
+Arquivos alterados:
+- package.json
+- src/routes/plano-inteligente.tsx
+- src/routes/treinos.tsx
+- src/lib/duofit/intelligent-plan.ts
+- src/lib/duofit/exercises.ts
+- src/styles.css
+- src/routes/__root.tsx
+
+Arquivos adicionados:
+- RELEASE_NOTES_1_2_3.md
+- PATCH_MANIFEST_v1_2_3.txt
+
+Resumo técnico:
+- Criada prévia editável local dentro da aba Plano Inteligente.
+- Criadas ações locais de substituir, editar e remover exercício.
+- Criado botão funcional para aplicar plano gerado na aba Treinos.
+- Expandida a base local de exercícios do motor inteligente.
+- Exportadas funções auxiliares do motor para substituição local.
+- Ajustada a biblioteca de exercícios para reconhecer IDs gerados pelo motor inteligente.
+- Mantido Supabase fora da etapa.
+- Mantido visual aprovado.
+
+Validação:
+- Build de produção concluído com sucesso.
+- TypeScript sem erros.
+- ESLint sem erros, apenas avisos antigos de Fast Refresh em componentes UI não alterados.

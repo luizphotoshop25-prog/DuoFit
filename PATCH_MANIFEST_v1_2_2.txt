@@ -1,0 +1,22 @@
+EvoluFit Duo v1.2.2 — Motor de treino mais inteligente
+
+Arquivos alterados:
+- package.json
+- CHANGELOG.md
+- RELEASE_NOTES_1_2_2.md
+- PATCH_MANIFEST_v1_2_2.txt
+- src/lib/duofit/intelligent-plan.ts
+- src/routes/plano-inteligente.tsx
+- src/styles.css
+
+Escopo:
+- Motor local de treino com exercícios sugeridos.
+- Volume por grupo muscular.
+- Filtros por equipamento, nível e limitações simples.
+- UI da nova seção “Exercícios sugeridos”.
+
+Fora do escopo:
+- Supabase.
+- Login/autenticação.
+- Salvamento real.
+- Geração de plano editável persistente.

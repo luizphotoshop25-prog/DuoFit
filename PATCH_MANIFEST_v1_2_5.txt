@@ -1,0 +1,23 @@
+EvoluFit Duo v1.2.5 — Supabase progressivo
+
+Arquivos alterados/criados:
+- package.json
+- package-lock.json
+- .env.example
+- README.md
+- CHANGELOG.md
+- RELEASE_NOTES_1_2_5.md
+- SUPABASE_SETUP_1_2_5.md
+- src/integrations/supabase/client.ts
+- src/lib/duofit/supabase-sync.ts
+- src/routes/configuracoes.tsx
+- src/routes/plano-inteligente.tsx
+- src/styles.css
+- supabase/migrations/20260612172500_v1_2_5_evolufit_profiles_and_saved_plans.sql
+
+Escopo:
+- integração Supabase opcional;
+- sincronização de perfis;
+- salvar/carregar plano ativo;
+- modo local preservado;
+- visual aprovado preservado.

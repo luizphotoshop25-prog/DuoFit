@@ -1,0 +1,15 @@
+EvoluFit Duo v1.2.1.2 — Acabamento final do Plano Inteligente
+
+Base: v1.2.1.1
+
+Arquivos alterados/adicionados:
+- CHANGELOG.md
+- package.json
+- package-lock.json
+- PATCH_MANIFEST_v1_2_1_2.txt
+- RELEASE_NOTES_1_2_1_2.md
+- src/lib/duofit/intelligent-plan.ts
+- src/routes/plano-inteligente.tsx
+- src/styles.css
+
+Observação: esta etapa mantém o motor local e não conecta Supabase.
